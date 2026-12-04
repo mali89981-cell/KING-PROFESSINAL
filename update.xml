@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<update>
-    <version>1.0.03</version>
+<item>
+    <version>1.0.0.3</version>
+    <!-- ⚠️ الرابط المباشر والفعلي لملف الـ zip المرفوع في الـ Releases -->
     <url>https://github.com</url>
-    <filename>update.zip</filename>
-    <changelog>إصلاح المشاكل السابقة وتحسين سرعة الأداة.</changelog>
-</update>
-
+    <filename>default.zip</filename>
+    <changelog>إصلاح المشاكل السابقة وتحسين سرعة الأداة</changelog>
+    <mandatory>true</mandatory>
+</item>
