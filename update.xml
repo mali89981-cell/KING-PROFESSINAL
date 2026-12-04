@@ -1,1 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item>
+    <version>1.0.0.3</version>
+    <!-- ⚠️ هتحط هنا رابط الـ zip المباشر لما تعمله ريليس برقم 1.0.0.3 -->
+    <url>https://github.com</url>
+    <filename>default.zip</filename>
+    <changelog>إصلاح المشاكل السابقة وتحسين سرعة الأداة وتكبير الواجهات النيون</changelog>
+    <mandatory>true</mandatory>
+</item>
 
