@@ -1,10 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<item>
-    <version>1.0.0.3</version>
-    <!-- 🚀 هنا تضع رابط تحميل ملف الـ zip المباشر المرفوع في الـ Releases -->
-    <url>https://github.com/mali89981-cell/KING-PROFESSINAL/releases/download/1.0.0.3/default.zip</url>
-    <filename>default.zip</filename>
-    <changelog>إصلاح المشاكل السابقة وتحسين سرعة الأداة</changelog>
-    <mandatory>true</mandatory>
-</item>
 
