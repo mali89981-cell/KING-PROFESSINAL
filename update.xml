@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>1.0.0.1</version>
-  <url>https://github.com</url>
+  <!-- 🚀 رفع رقم الإصدار ليتأكد البوت القديم من وجود ملف جديد -->
+  <version>1.0.0.2</version>
+  
+  <!-- ⚠️ الرابط المباشر للملف المرفوع ببيانات الأصول -->
+  <url>https://github.com/mali89981-cell/KING-PROFESSINAL/releases/download/1.0.0.1/555.zip</url>
+  
+  <!-- 🔒 البصمة الرقمية التي وثقتها للحماية ومنع الفشل الصامت -->
+  <sha256>763a6258bec04233b196afc7984c319297212af8cf00d50dcfdfe8a1fc3de6ab</sha256>
+  
   <mandatory>true</mandatory>
 </item>
+
