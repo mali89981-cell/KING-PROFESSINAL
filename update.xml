@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
     <version>1.0.0.3</version>
-    <url>رابط_تحميل_الملف_المضغوط_المباشر</url>
-    <changelog>رابط_صفحة_التغييرات_أو_اكتب_هنا_التحديثات</changelog>
+    <url>https://github.com</url>
+    <changelog>إصلاح مشكلة إعادة فتح صفحة اللعبة تلقائياً عند الإغلاق وتحديث نظام الحماية.</changelog>
 </item>
-
